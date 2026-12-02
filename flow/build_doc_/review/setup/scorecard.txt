@@ -10,7 +10,7 @@ pages read by OCR                                          0                    
 scans (a page with no text layer)                    0 (0%)      0.2%         0 (0%)         -         0 (0%)         -         0 (0%)      0.2%
 legacy font or hidden text, read by OCR              0 (0%)      1.3%         0 (0%)         -         0 (0%)         -         0 (0%)      1.3%
 pages read by OCR [of pages]                         0 (0%)      1.2%         0 (0%)         -         0 (0%)         -         0 (0%)      1.2%
-words a page (median)                                   218       248            844         -            210         -            227       248
+words a page (median)                                   217       248            844         -            208         -            225       248
 under 30 words a page                                0 (0%)        0%         0 (0%)         -         0 (0%)         -         0 (0%)        0%
 characters not converted                          10 (1.6%)        2%         0 (0%)         -       4 (1.3%)         -         6 (2%)        2%
 no subject                                         3 (0.5%)      0.1%         0 (0%)         -       2 (0.7%)         -       1 (0.3%)      0.1%
@@ -19,15 +19,15 @@ no order kind                                     10 (1.6%)      0.3%       1 (1
 no issue date                                     34 (5.6%)      3.3%       1 (100%)!        -      25 (8.2%)         -       8 (2.6%)      3.3%
 no GR code                                         3 (0.5%)      0.8%       1 (100%)!        -         0 (0%)         -       2 (0.7%)      0.8%
 no issue date, nor the portal's                      0 (0%)        0%         0 (0%)         -         0 (0%)         -         0 (0%)        0%
-no decision section                               11 (1.8%)      0.4%       1 (100%)!        -       8 (2.6%)         -       2 (0.7%)      0.4%
+no decision section                               10 (1.6%)      0.4%       1 (100%)!        -       8 (2.6%)         -       1 (0.3%)      0.4%
 no masthead section                                5 (0.8%)        0%       1 (100%)!        -       4 (1.3%)         -         0 (0%)        0%
 no signature section                              15 (2.5%)      0.9%       1 (100%)!        -         9 (3%)         -       5 (1.6%)      0.9%
-a section found without its heading               38 (6.2%)      8.7%         0 (0%)         -      26 (8.5%)         -      12 (3.9%)      8.7%
-with tables                                     162 (26.6%)     76.1%       1 (100%)         -     94 (30.8%)         -       67 (22%)     76.1%
-a table cell spilling                              4 (0.7%)      1.9%         0 (0%)         -       2 (0.7%)         -       2 (0.7%)      1.9%
+a section found without its heading               34 (5.6%)      8.7%         0 (0%)         -      24 (7.9%)         -      10 (3.3%)      8.7%
+with tables                                     154 (25.2%)     76.1%       1 (100%)         -     89 (29.2%)         -     64 (21.1%)     76.1%
+a table cell spilling                              1 (0.2%)      1.9%         0 (0%)         -         0 (0%)         -       1 (0.3%)      1.9%
 a scan's table not kept                              0 (0%)      0.1%         0 (0%)         -         0 (0%)         -         0 (0%)      0.1%
-flagged: a sentence cut in two                  161 (26.4%)     20.3%       1 (100%)!        -     95 (31.1%)         -     65 (21.4%)     20.3%
-flagged: a table to check                         36 (5.9%)      9.1%         0 (0%)         -     31 (10.2%)         -       5 (1.6%)      9.1%
+flagged: a sentence cut in two                   78 (12.8%)     20.3%       1 (100%)!        -     48 (15.7%)         -      29 (9.5%)     20.3%
+flagged: a table to check                         32 (5.2%)      9.1%         0 (0%)         -      30 (9.8%)         -       2 (0.7%)      9.1%
 flagged: list lines read as one paragraph          1 (0.2%)      0.8%         0 (0%)         -       1 (0.3%)         -         0 (0%)      0.8%
 flagged: suspect characters                      75 (12.3%)     19.4%         0 (0%)         -     47 (15.4%)         -      28 (9.2%)     19.4%
 issue date = portal's date (of those read)      571 (99.5%)     99.6%              -         -    278 (99.3%)         -    293 (99.7%)     99.6%
@@ -40,10 +40,10 @@ the GRs behind each flag (to find the cause):
   no order kind: 10 GRs, review/setup/scorecard/no_order_kind.tsv
   no issue date: 34 GRs, review/setup/scorecard/no_issue_date.tsv
   no GR code: 3 GRs, review/setup/scorecard/no_gr_code.tsv
-  no decision section: 11 GRs, review/setup/scorecard/no_decision_section.tsv
+  no decision section: 10 GRs, review/setup/scorecard/no_decision_section.tsv
   no masthead section: 5 GRs, review/setup/scorecard/no_masthead_section.tsv
   no signature section: 15 GRs, review/setup/scorecard/no_signature_section.tsv
-  flagged: a sentence cut in two: 161 GRs, review/setup/scorecard/flagged_a_sentence_cut_in_two.tsv
+  flagged: a sentence cut in two: 78 GRs, review/setup/scorecard/flagged_a_sentence_cut_in_two.tsv
   issue date differs from the portal's: 3 GRs (2 within a month), review/setup/scorecard/dates.tsv
 
 20 GRs for a person to mark (ok: y/n; note: what is wrong): review/setup/samples.tsv

@@ -12,18 +12,19 @@ Over 610 files (written by `docflow export`).
 | text | `core:text_unread` | warning | 1 | 0.2% | 1 |
 | text_check | `core:text_suspect` | info | 60 | 9.8% | 89 |
 | text_check | `core:text_suspect` | warning | 15 | 2.5% | 24 |
-| table_check | `core:table_total` | warning | 20 | 3.3% | 54 |
-| table_check | `core:table_column_empty` | info | 7 | 1.1% | 28 |
-| table_check | `core:cell_spill` | warning | 4 | 0.7% | 7 |
-| role_check | `core:running_header` | warning | 16 | 2.6% | 63 |
+| table_check | `core:table_total` | warning | 21 | 3.4% | 57 |
+| table_check | `core:table_column_empty` | info | 7 | 1.1% | 24 |
+| table_check | `core:table_rows_missing` | warning | 4 | 0.7% | 4 |
+| table_check | `core:cell_spill` | warning | 1 | 0.2% | 1 |
+| role_check | `core:running_header` | warning | 25 | 4.1% | 73 |
 | role_check | `core:role_missing` | warning | 35 | 5.7% | 51 |
-| role_check | `core:section_inferred` | info | 38 | 6.2% | 42 |
+| role_check | `core:section_inferred` | info | 34 | 5.6% | 36 |
 | role_check | `core:value_missing` | warning | 15 | 2.5% | 15 |
-| role_check | `core:marker_sequence` | warning | 8 | 1.3% | 11 |
+| role_check | `core:marker_sequence` | warning | 7 | 1.1% | 9 |
 | role_check | `core:section_missing` | warning | 6 | 1.0% | 6 |
 | role_check | `core:date_order` | warning | 5 | 0.8% | 5 |
 | role_check | `core:page_number` | warning | 1 | 0.2% | 2 |
-| block_check | `core:block_unfinished` | info | 161 | 26.4% | 394 |
-| block_check | `core:table_review` | info | 36 | 5.9% | 55 |
+| block_check | `core:block_unfinished` | info | 78 | 12.8% | 248 |
+| block_check | `core:table_review` | info | 32 | 5.2% | 50 |
 | block_check | `core:lines_run_together` | info | 1 | 0.2% | 1 |
 <!-- /issues -->
