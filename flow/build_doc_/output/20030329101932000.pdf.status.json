@@ -8,15 +8,21 @@
     "sha1": "XZPDLGQN4V5AELZ2LIQISQF44Y6NWN5W"
   },
   "state": {
-    "last_revision": 21,
+    "last_revision": 22,
     "edits_file": "20030329101932000.pdf.edits.yml",
     "edits_hash": "",
-    "steps": {},
+    "steps": {
+      "page_ocr": {
+        "status": "waiting",
+        "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahhouse/flow/build_doc_/batches/not_sent.jsonl)",
+        "at": "2026-12-14T20:03:35.092724+00:00"
+      }
+    },
     "steps_seen": {
       "import": "1460cb81a4e1078e287020f113649d08eb2714508c8b81a112c30f58dba2802c 1460cb81a4e1078e287020f113649d08eb2714508c8b81a112c30f58dba2802c 1",
       "text": "fc76c8e10866e902 825da28f708a1999 1",
-      "text_kind": "3e69ecba70976004 db31bb11743d2379 1",
-      "page_ocr": "- - 0",
+      "text_kind": "894beda8b7950113 31805f5b9b3e1eba 1",
+      "page_ocr": "- - 1",
       "ocr_doubt": "ab6e15f14a7fbae1 7d1e54467db8d8fd 1",
       "budget_ocr": "614debac950bc280 8ca8730ecfcbcf74 1",
       "gcv_page": "- - 0",
@@ -33,12 +39,12 @@
       "role_check": "912fcbbecb1e93c4 d147ba7fee59afaa 1",
       "block_check": "72f7b103eaeec76b 5194c11fa83320da 1",
       "values": "3ac833cc733eb3bb 9f733cc75681f214 1",
-      "issues_report": "413a24e37d39c3f9 - 1",
-      "repeats_report": "1d299159996ae0e8 - 1",
-      "tables_report": "9b60fa1177a33190 - 1"
+      "issues_report": "53b12bc652914413 - 1",
+      "repeats_report": "a2767dd7e4af8f9a - 1",
+      "tables_report": "092ac8eabd24f803 - 1"
     }
   },
-  "status": "done",
+  "status": "waiting",
   "issues": {
     "total": 9,
     "by_code": {
@@ -157,14 +163,18 @@
     }
   },
   "pages": 7,
-  "image_pages": 0,
+  "image_pages": 1,
   "output": {
     "path": "../../export/build_doc_/20030329101932000.pdf.govdoc.json.zst",
-    "sha256": "be3bb44d0be10b3f41060fd0f20dc34f58377e5fbeac807867421eb53a606421",
-    "sha1": "2C7QSESYFNLZT57PFA6ISXMAN4FWHC4Y",
-    "size": 30726,
-    "revision": 21
+    "sha256": "2edabec65f57b01a1aa55bb0d471bfb4e8dd0390ace78098cc01001b8804662c",
+    "sha1": "4ZC5RYLZ4VLM7YAOBWLASJIYZGKJ3VR6",
+    "size": 30846,
+    "revision": 22
   },
   "fingerprint_applies": "4f093582ffd9ba6a",
-  "fingerprint": "c262784e8ec5f193"
+  "unread_pages": 1,
+  "problem": {
+    "step": "page_ocr",
+    "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahhouse/flow/build_doc_/batches/not_sent.jsonl)"
+  }
 }

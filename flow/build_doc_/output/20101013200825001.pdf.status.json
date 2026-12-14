@@ -1,11 +1,69 @@
 {
   "name": "20101013200825001.pdf",
-  "file_id": null,
+  "file_id": "f_00b01c4d35eeea2c",
   "source": {
     "path": "input/pdfs/2010-09/20101013200825001.pdf",
     "sha256": "00b01c4d35eeea2c3ee12c9650d1269d101e8c05e4e5ca32f77071ee4408ff3f",
-    "sha1": "WOK6VCHG5BQZOTEAADQ4JT5WG2FFXQ4V"
+    "sha1": "WOK6VCHG5BQZOTEAADQ4JT5WG2FFXQ4V",
+    "record_hash": "95ab32678edd28bc",
+    "page_count": 29,
+    "pages_read": "1-17"
   },
-  "status": "skipped",
-  "reason": "29 pages, over max_pages 20"
+  "state": {
+    "last_revision": 1,
+    "edits_file": "20101013200825001.pdf.edits.yml",
+    "edits_hash": "",
+    "steps": {
+      "text": {
+        "status": "waiting",
+        "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahhouse/flow/build_doc_/batches/not_sent.jsonl)",
+        "at": "2026-12-14T20:03:32.900930+00:00"
+      }
+    },
+    "steps_seen": {
+      "import": "8d5ae7bafea52a00 8d5ae7bafea52a00 1",
+      "text": "- - 1",
+      "text_kind": "- - 1",
+      "page_ocr": "- - 0",
+      "ocr_doubt": "- - 1",
+      "budget_ocr": "- - 1",
+      "gcv_page": "- - 0",
+      "words": "- - 1",
+      "text_check": "- - 1",
+      "shapes": "- - 1",
+      "lines": "- - 1",
+      "layout": "- - 1",
+      "tables": "- - 1",
+      "table_check": "- - 1",
+      "split": "- - 1",
+      "roles": "- - 1",
+      "lists": "- - 1",
+      "role_check": "- - 1",
+      "block_check": "- - 1",
+      "values": "- - 1",
+      "issues_report": "e85dfa9c4ffdaf22 - 1",
+      "repeats_report": "4110e991f43017cb - 1",
+      "tables_report": "337f5d69dc6e4c7b - 1"
+    }
+  },
+  "status": "waiting",
+  "issues": {
+    "total": 0,
+    "by_code": {}
+  },
+  "versions": {},
+  "pages": 0,
+  "image_pages": 0,
+  "output": {
+    "path": "../../export/build_doc_/20101013200825001.pdf.govdoc.json.zst",
+    "sha256": "dd99cb58fd1d41014218dca3df9d11f7ff135047dd3ee32cb7ee7a4ec771246a",
+    "sha1": "3OEZJEBDV4L2EVDAZ4R5EZIIG2EH2CVR",
+    "size": 619,
+    "revision": 1
+  },
+  "fingerprint_applies": "4f093582ffd9ba6a",
+  "problem": {
+    "step": "text",
+    "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahhouse/flow/build_doc_/batches/not_sent.jsonl)"
+  }
 }
