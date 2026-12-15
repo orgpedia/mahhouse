@@ -8,25 +8,19 @@
     "sha1": "FKWUDYY6T6DUNVZ6BUTQVL63CIXNDH47"
   },
   "state": {
-    "last_revision": 22,
+    "last_revision": 26,
     "edits_file": "20030327135126000.pdf.edits.yml",
     "edits_hash": "",
-    "steps": {
-      "page_ocr": {
-        "status": "waiting",
-        "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahhouse/flow/build_doc_/batches/deferred.jsonl)",
-        "at": "2026-12-15T06:13:21.512408+00:00"
-      }
-    },
+    "steps": {},
     "steps_seen": {
       "import": "deae5d04b0051d829e99ae172b9e4d0ebb18645fd78addad9750b22caf05c452 deae5d04b0051d829e99ae172b9e4d0ebb18645fd78addad9750b22caf05c452 1",
       "text": "0e6b7748b818dfff 70fde78d6e2c6472 1",
       "text_kind": "0173f090150fc4f0 71faf750bb62b52d 1",
-      "page_ocr": "- - 1",
-      "ocr_doubt": "a693ebc64aaba319 ad24afdf11d91120 1",
-      "budget_ocr": "4d72a83077f139df 9071ce8257d2c8fb 1",
+      "page_ocr": "92f517e813d0bd34 97ebc184c1a32d65 1",
+      "ocr_doubt": "b80795f9a24dcd25 adc27c9f7bc58b02 1",
+      "budget_ocr": "1eca52a0871b0bbb f48963b7afc7157e 1",
       "gcv_page": "- - 0",
-      "words": "83f1392e71b27db7 c819bff46f9b98ad 1",
+      "words": "90ccd976590f5d96 c819bff46f9b98ad 1",
       "text_check": "1fd6233609d710a3 c9acbaebc0e4d5ab 1",
       "shapes": "5368a7abfdff57af f8a8c569d4d9ccf3 1",
       "lines": "f9106143bf2d45a2 560707e868eda2dd 1",
@@ -39,12 +33,12 @@
       "role_check": "7633dd6303c78d2d 8fb58a149877cc24 1",
       "block_check": "f5d40e6fd477c84b 3452fff2b2b598a6 1",
       "values": "a16e810616d4ddb9 7e843e5431dbff54 1",
-      "issues_report": "05c1c5f7305d7a84 - 1",
-      "repeats_report": "1bbb312fafc814ab - 1",
-      "tables_report": "982fbc6f4775d13e - 1"
+      "issues_report": "7318bb08dfd8818a - 1",
+      "repeats_report": "5e1f1d0bed9f5b3c - 1",
+      "tables_report": "af63ed71b85ec34a - 1"
     }
   },
-  "status": "waiting",
+  "status": "done",
   "issues": {
     "total": 15,
     "by_code": {
@@ -160,21 +154,22 @@
       "task": "value_tagger",
       "version": "1",
       "config_hash": "a4cacb04eb078be5"
+    },
+    "page_ocr": {
+      "task": "page_ocr",
+      "version": "1",
+      "config_hash": "d4c394364a300c45"
     }
   },
   "pages": 8,
   "image_pages": 2,
   "output": {
     "path": "../../export/build_doc_/20030327135126000.pdf.govdoc.json.zst",
-    "sha256": "e12b7aab86a5b3a6a082d637a8303e3b306bba8f5c7bc2038316905c2d66495a",
-    "sha1": "S5K6KAD3A6EHLNRIJJKDD5TYTI6KCGC2",
-    "size": 36444,
-    "revision": 22
+    "sha256": "f40a6bbec3e2a77f6840a716b02c387832bc7f0891753a1c3efe86baad51f909",
+    "sha1": "ANDGZEVLZEQZJAUUPKERVPWBEKZAKNZY",
+    "size": 36606,
+    "revision": 26
   },
   "fingerprint_applies": "4f093582ffd9ba6a",
-  "unread_pages": 2,
-  "problem": {
-    "step": "page_ocr",
-    "reason": "indic: deferred to a batch (/Users/mukund/orgpedia/mahnew/mahhouse/flow/build_doc_/batches/deferred.jsonl)"
-  }
+  "fingerprint": "7ff8aa3db2b0a62d"
 }
